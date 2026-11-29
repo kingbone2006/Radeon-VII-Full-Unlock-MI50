@@ -80,6 +80,9 @@ Bộ công cụ tự động cho **AMD Radeon Instinct MI50** (đã flash vBIOS 
 
 ## Kết quả thực tế (Verified Result)
 
+- **Giao diện công cụ (`Kich_Hoat_Radeon_VII.bat`):** Tự động nhận diện nhánh Registry GPU và cho phép chọn mốc TDP + tích chọn tính năng:
+  ![Giao diện Kich_Hoat_Radeon_VII.bat](assets/tool-ui.png)
+
 Sau khi chạy script kích hoạt và khởi động lại máy:
 
 - **Tab Gaming (AMD Software: Adrenalin Edition):** Mở khóa đầy đủ *Radeon Anti-Lag, Radeon Chill, Image Sharpening, Enhanced Sync, FreeSync* và hiển thị `AMD Radeon VII`:
