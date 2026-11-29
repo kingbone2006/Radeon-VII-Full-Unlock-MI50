@@ -53,10 +53,23 @@ Bộ công cụ tự động cho **AMD Radeon Instinct MI50** (đã flash vBIOS 
 
 ---
 
-## Hướng dẫn sử dụng
+## Tải về & Cài đặt nhanh (Quick Download & Install)
 
-1. Tải bản đóng gói sẵn tại mục **[Releases](https://github.com/kingbone2006/Radeon-VII-Full-Unlock-MI50/releases/latest)** (hoặc `git clone`) và giải nén thư mục dự án.
-2. Nhấp đúp vào **`Kich_Hoat_Radeon_VII.bat`** (bấm **Yes** khi Windows hỏi quyền Administrator).
+> [!TIP]
+> **Không cần biết dùng Git hay lập trình!** Bạn chỉ cần tải file `.zip` đóng gói sẵn theo 3 bước dưới đây:
+
+1. **Tải về:** Bấm vào trang **[Releases (Phiên bản mới nhất)](https://github.com/kingbone2006/Radeon-VII-Full-Unlock-MI50/releases/latest)** → kéo xuống mục **Assets** → bấm tải file **`Radeon-VII-Full-Unlock-MI50-v1.0.0.zip`**.
+   *(Hoặc tải trực tiếp: [Radeon-VII-Full-Unlock-MI50-v1.0.0.zip](https://github.com/kingbone2006/Radeon-VII-Full-Unlock-MI50/releases/download/v1.0.0/Radeon-VII-Full-Unlock-MI50-v1.0.0.zip))*
+2. **Giải nén:** Chuột phải vào file `.zip` vừa tải → chọn **Extract All...** (hoặc dùng WinRAR / 7-Zip giải nén ra một thư mục riêng, **không chạy trực tiếp bên trong file nén**).
+3. **Chạy công cụ:** Nhấp đúp vào **`Kich_Hoat_Radeon_VII.bat`** → bấm **Yes** nếu Windows hỏi quyền Administrator → làm theo hướng dẫn bên dưới.
+
+*(Dành cho developer muốn dùng Git: `git clone https://github.com/kingbone2006/Radeon-VII-Full-Unlock-MI50.git`)*
+
+---
+
+## Hướng dẫn sử dụng chi tiết
+
+1. Mở **`Kich_Hoat_Radeon_VII.bat`** (bấm **Yes** khi Windows hỏi quyền Administrator).
 3. **Bước 1 — Chọn mốc TDP** (hoặc chọn `[5]` để giữ nguyên TDP):
    - **`[1]` 190W:** An toàn, mát mẻ — phù hợp cho tản lồng sóc (blower) server hoặc tản nhỏ.
    - **`[2]` 250W:** Chuẩn Radeon VII *(Khuyên dùng)* — cân bằng tốt giữa hiệu năng và nhiệt độ cho card đã độ tản 2–3 quạt.
