@@ -149,7 +149,12 @@ powershell -NoProfile -Command "Get-ChildItem 'HKLM:\SYSTEM\CurrentControlSet\En
 echo     -^> Hoan tat dong bo ten card!
 
 echo.
-echo [4/4] Dang khoi dong lai giao dien AMD Software...
+echo [4/5] Dang mo khoa tuy chinh MSI Afterburner (neu da cai dat)...
+powershell -NoProfile -Command "$paths = @('C:\Program Files (x86)\MSI Afterburner\MSIAfterburner.cfg', 'C:\Program Files\MSI Afterburner\MSIAfterburner.cfg'); foreach ($p in $paths) { if (Test-Path $p) { Stop-Process -Name 'MSIAfterburner' -Force -ErrorAction SilentlyContinue; Start-Sleep -Milliseconds 500; $c = Get-Content $p -Raw; $c = $c -replace '(?m)^(UnlockVoltageControl\s*=\s*)0', '${1}1'; $c = $c -replace '(?m)^(UnlockVoltageMonitoring\s*=\s*)0', '${1}1'; $c = $c -replace '(?m)^(UnofficialOverclockingMode\s*=\s*)0', '${1}1'; $c = $c -replace '(?m)^(ODNX2UnofficialOverclocking\s*=\s*)0', '${1}1'; $c = $c -replace '(?m)^UnofficialOverclockingEULA\s*=.*$', 'UnofficialOverclockingEULA = I confirm that I am aware of unofficial overclocking limitations and fully understand that MSI will not provide me any support on it'; Set-Content -Path $p -Value $c -NoNewline } }" >nul 2>&1
+echo     -^> Da mo khoa cau hinh MSI Afterburner!
+
+echo.
+echo [5/5] Dang khoi dong lai giao dien AMD Software...
 taskkill /f /im RadeonSoftware.exe >nul 2>&1
 taskkill /f /im AMDRSServ.exe >nul 2>&1
 taskkill /f /im AMDRSSrcExt.exe >nul 2>&1

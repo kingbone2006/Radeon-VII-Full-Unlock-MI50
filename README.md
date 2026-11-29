@@ -13,6 +13,7 @@ Bộ công cụ tự động kích hoạt đầy đủ tính năng **AMD Softwar
 - **Mở khóa tab Performance > Tuning (WattMan / OverDrive 8):**
   - Bổ sung **SoftPowerPlayTable (SPPT)** từ bảng thông số Radeon VII để kích hoạt đầy đủ các thanh trượt: *Auto Overclock / Undervolt*, *Manual GPU Clock*, *Voltage*, *VRAM HBM2 Clock*, *Fan Curve* và *Power Limit*.
 - **Tùy chọn linh hoạt 4 mốc TDP:** `190W`, `250W`, `300W`, `350W` (kèm file `.mpt` và `MorePowerTool.zip` để tinh chỉnh sâu).
+- **Tự động mở khóa MSI Afterburner** *(nếu máy đã cài)*: Tắt `EnableULPS` trong Registry, tự động bật `UnlockVoltageControl`, `UnlockVoltageMonitoring`, `UnofficialOverclockingMode` và `ODNX2UnofficialOverclocking` trong `MSIAfterburner.cfg` để mở khóa các thanh trượt chỉnh Core, VRAM, Voltage, Power Limit và Fan.
 - **Hỗ trợ khôi phục 1 chạm (`[0]`):** Gỡ bỏ toàn bộ mod TDP và cờ Registry để quay về trạng thái gốc của driver & vBIOS.
 
 ---

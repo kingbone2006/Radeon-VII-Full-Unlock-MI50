@@ -10,6 +10,7 @@ Windows Registry Editor Version 5.00
 "HardwareInformation.ChipType"=hex:41,00,4d,00,44,00,20,00,52,00,61,00,64,00,65,00,6f,00,6e,00,20,00,47,00,72,00,61,00,70,00,68,00,69,00,63,00,73,00,20,00,50,00,72,00,6f,00,63,00,65,00,73,00,73,00,6f,00,72,00,20,00,28,00,30,00,78,00,36,00,36,00,41,00,31,00,29,00,00,00
 "DisableWorkstation"=dword:00000001
 "ForceWorkstationSupport"=dword:00000000
+"EnableULPS"=dword:00000000
 "KMD_IsGamingDriver"=dword:00000001
 "KMD_ForceReportNonWorkStation"=dword:00000001
 "KMD_SoftwareOverdriveSupport"=dword:00000001
@@ -66,6 +67,7 @@ Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\amdkmdag]
 "DisableWorkstation"=dword:00000001
 "ForceWorkstationSupport"=dword:00000000
+"EnableULPS"=dword:00000000
 "KMD_IsGamingDriver"=dword:00000001
 "KMD_ForceReportNonWorkStation"=dword:00000001
 "KMD_SoftwareOverdriveSupport"=dword:00000001
@@ -80,6 +82,7 @@ Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\amdkmdap]
 "DisableWorkstation"=dword:00000001
 "ForceWorkstationSupport"=dword:00000000
+"EnableULPS"=dword:00000000
 "KMD_IsGamingDriver"=dword:00000001
 "KMD_ForceReportNonWorkStation"=dword:00000001
 "KMD_SoftwareOverdriveSupport"=dword:00000001
@@ -91,6 +94,7 @@ Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\amdwddmg]
 "DisableWorkstation"=dword:00000001
 "ForceWorkstationSupport"=dword:00000000
+"EnableULPS"=dword:00000000
 "KMD_IsGamingDriver"=dword:00000001
 "KMD_ForceReportNonWorkStation"=dword:00000001
 "KMD_SoftwareOverdriveSupport"=dword:00000001
@@ -102,6 +106,7 @@ Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\amdgpuv]
 "DisableWorkstation"=dword:00000001
 "ForceWorkstationSupport"=dword:00000000
+"EnableULPS"=dword:00000000
 "KMD_IsGamingDriver"=dword:00000001
 "KMD_ForceReportNonWorkStation"=dword:00000001
 "KMD_SoftwareOverdriveSupport"=dword:00000001
@@ -113,6 +118,7 @@ Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\atikmdag]
 "DisableWorkstation"=dword:00000001
 "ForceWorkstationSupport"=dword:00000000
+"EnableULPS"=dword:00000000
 "KMD_IsGamingDriver"=dword:00000001
 "KMD_ForceReportNonWorkStation"=dword:00000001
 "KMD_SoftwareOverdriveSupport"=dword:00000001
