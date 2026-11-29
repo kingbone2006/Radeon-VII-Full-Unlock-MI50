@@ -3,6 +3,8 @@
 ![Windows](https://img.shields.io/badge/OS-Windows%2010%20%2F%2011-0078D6?logo=windows&logoColor=white)
 ![GPU](https://img.shields.io/badge/GPU-AMD%20MI50%20%2F%20Pro%20VII%20(Vega%2020)-ED1C24?logo=amd&logoColor=white)
 ![ReBAR](https://img.shields.io/badge/Resizable%20BAR-16GB%20VRAM%20Unlocked-success)
+![License](https://img.shields.io/badge/License-MIT-blue.svg)
+![GitHub stars](https://img.shields.io/github/stars/kingbone2006/Radeon-VII-Full-Unlock-MI50?style=social)
 
 Bộ công cụ tự động cho **AMD Radeon Instinct MI50** (đã flash vBIOS **Radeon Pro VII** / **Radeon VII**) giúp kích hoạt đầy đủ **AMD Software: Adrenalin Edition** (Menu Gaming, Record & Stream, Overlay, WattMan / OverDrive 8), mở khóa **4 mốc TDP (190W / 250W / 300W / 350W)**, **Resizable BAR / Smart Access Memory (SAM)** và đổi tên hiển thị thành **AMD Radeon VII**.
 
@@ -53,7 +55,7 @@ Bộ công cụ tự động cho **AMD Radeon Instinct MI50** (đã flash vBIOS 
 
 ## Hướng dẫn sử dụng
 
-1. Tải về (hoặc `git clone`) và giải nén thư mục dự án.
+1. Tải bản đóng gói sẵn tại mục **[Releases](https://github.com/kingbone2006/Radeon-VII-Full-Unlock-MI50/releases/latest)** (hoặc `git clone`) và giải nén thư mục dự án.
 2. Nhấp đúp vào **`Kich_Hoat_Radeon_VII.bat`** (bấm **Yes** khi Windows hỏi quyền Administrator).
 3. **Bước 1 — Chọn mốc TDP** (hoặc chọn `[5]` để giữ nguyên TDP):
    - **`[1]` 190W:** An toàn, mát mẻ — phù hợp cho tản lồng sóc (blower) server hoặc tản nhỏ.
@@ -73,6 +75,14 @@ Bộ công cụ tự động cho **AMD Radeon Instinct MI50** (đã flash vBIOS 
 6. Sau khi vào lại Windows:
    - Mở **AMD Software** để kiểm tra tab **Gaming** và **Performance > Tuning (WattMan)**.
    - Mở **GPU-Z > Advanced > PCIe Resizable BAR** để xác nhận `Resizable BAR: Enabled` và `BAR0: 16384 MB`.
+
+---
+
+## Kết quả thực tế (Verified Result)
+
+Sau khi chạy script kích hoạt và khởi động lại máy, **GPU-Z** xác nhận `AMD Radeon VII`, `Resizable BAR: Enabled` và **`BAR0: 16384 MB`** (mở đủ 16 GB HBM2 VRAM):
+
+![GPU-Z Resizable BAR Enabled 16384 MB](assets/gpuz-rebar.png)
 
 ---
 
