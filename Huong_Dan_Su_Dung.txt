@@ -1,0 +1,38 @@
+============================================================================
+  HUONG DAN SU DUNG BO KICH HOAT RADEON VII FULL TINH NANG (MI50 / PRO VII)
+============================================================================
+
+1. YEU CAU TRUOC KHI CHAY:
+   - Card MI50 da duoc flash vBIOS sang Radeon Pro VII (hoac Radeon VII).
+   - May da cai san driver AMD (khuyen dung ban Adrenalin 24.9.1 / 25.3.1 R.ID
+     hoac AMD PRO Edition kem giao dien CNext).
+
+2. CAC FILE TRONG THU MUC NAY:
+   - Kich_Hoat_Radeon_VII.bat : File chay chinh (tu dong nhan dien GPU & TDP).
+   - adrenalin_unlock.reg     : Mo khoa Menu Gaming, WattMan, Adrenalin
+                                Edition va doi ten card thanh AMD Radeon VII.
+   - sppt_190W.reg            : Bang PowerPlay mo khoa WattMan muc 190W.
+   - sppt_250W.reg            : Bang PowerPlay mo khoa WattMan muc 250W.
+   - sppt_300W.reg            : Bang PowerPlay mo khoa WattMan muc 300W.
+   - sppt_350W.reg            : Bang PowerPlay mo khoa WattMan muc 350W.
+   - sppt_*.mpt               : File profile goc de mo bang MorePowerTool.
+   - MorePowerTool.zip        : Cong cu tuy chinh sau PowerPlay (neu can).
+
+3. CACH THUC HIEN:
+   - Buoc 1: Chay file "Kich_Hoat_Radeon_VII.bat" (bam Yes neu Windows hoi UAC).
+   - Buoc 2: Chon muc TDP phu hop voi tan nhiet cua ban:
+             [1] 190W : An toan, mat me cho tan long soc / tan nho.
+             [2] 250W : Chuan Radeon VII (KHUYEN DUNG).
+             [3] 300W / [4] 350W : Chi dung khi tan nhiet & nguon rat tot.
+   - Buoc 3: Chon Y de khoi dong lai may (Restart).
+   - Buoc 4: Sau khi vao lai Windows, mo AMD Software:
+             + Tab Gaming & Record & Stream da duoc kich hoat.
+             + Tab Performance > Tuning (WattMan) da mo khoa day du:
+               Auto Overclock, Undervolt, GPU Clock, VRAM HBM2, Fan, Power.
+
+4. LUU Y QUAN TRONG:
+   - Luon theo doi nhiet do Hotspot (Junction) va HBM2 khi test game/3DMark.
+   - Neu muon khoi phuc ve mac dinh ban dau cua driver va vBIOS (xoa TDP mod
+     va go cac co mod Gaming/OverDrive), chay lai file .bat va chon phim [0],
+     sau do khoi dong lai may.
+============================================================================
