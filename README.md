@@ -126,3 +126,19 @@ One-click Windows batch toolkit for **AMD Radeon Instinct MI50** (flashed with *
 ---
 
 Nếu thấy dự án hữu ích, hãy tặng mình **1 Star ⭐** trên GitHub để nhiều anh em dùng MI50 / Radeon Pro VII biết đến hơn nhé!
+
+---
+
+## 💖 Ủng hộ dự án (Donate)
+
+Nếu bạn thích Project này và thấy nó hữu ích, bạn có thể ủng hộ và mời tôi 1 ly cà phê thông qua mã QR bên dưới:
+
+<div align="center">
+
+<img src="assets/donate_qr.jpg" alt="Mã QR Donate" width="280" style="border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
+
+<br/>
+
+*Cảm ơn sự đồng hành và ủng hộ của các bạn! ❤️*
+
+</div>
