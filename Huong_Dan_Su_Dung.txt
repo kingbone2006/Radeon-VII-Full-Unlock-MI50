@@ -20,12 +20,16 @@
 
 3. CACH THUC HIEN:
    - Buoc 1: Chay file "Kich_Hoat_Radeon_VII.bat" (bam Yes neu Windows hoi UAC).
-   - Buoc 2: Chon muc TDP phu hop voi tan nhiet cua ban:
+   - Buoc 2: Chon muc TDP phu hop voi tan nhiet cua ban (hoac [5] Tuy chinh):
              [1] 190W : An toan, mat me cho tan long soc / tan nho.
              [2] 250W : Chuan Radeon VII (KHUYEN DUNG).
              [3] 300W / [4] 350W : Chi dung khi tan nhiet & nguon rat tot.
-   - Buoc 3: Chon Y de khoi dong lai may (Restart).
-   - Buoc 4: Sau khi vao lai Windows, mo AMD Software:
+             [5] Tuy chinh tinh nang (khong thay doi TDP mac dinh).
+   - Buoc 3: Tich chon cac tinh nang can kich hoat (nhap 1-4 de bat/tat,
+             A de chon/bo chon tat ca), bam S de Bat dau hoac B de Quay lai.
+             (Luu y ReBAR: BIOS can bat Above 4G Decoding, Resizable BAR & tat CSM).
+   - Buoc 4: Chon Y de khoi dong lai may (Restart).
+   - Buoc 5: Sau khi vao lai Windows, mo AMD Software:
              + Tab Gaming & Record & Stream da duoc kich hoat.
              + Tab Performance > Tuning (WattMan) da mo khoa day du:
                Auto Overclock, Undervolt, GPU Clock, VRAM HBM2, Fan, Power.

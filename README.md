@@ -1,20 +1,26 @@
 # Radeon VII Full Unlock (MI50 / Radeon Pro VII)
 
-Bộ công cụ tự động kích hoạt đầy đủ tính năng **AMD Software: Adrenalin Edition** (Menu Gaming, Record & Stream, Overlay, WattMan / OverDrive 8), mở khóa các mốc **TDP (190W / 250W / 300W / 350W)** và đổi tên card thành **AMD Radeon VII** dành cho card **AMD Radeon Instinct MI50** đã flash vBIOS **Radeon Pro VII** (hoặc dùng cho Radeon Pro VII).
+![Windows](https://img.shields.io/badge/OS-Windows%2010%20%2F%2011-0078D6?logo=windows&logoColor=white)
+![GPU](https://img.shields.io/badge/GPU-AMD%20MI50%20%2F%20Pro%20VII%20(Vega%2020)-ED1C24?logo=amd&logoColor=white)
+![ReBAR](https://img.shields.io/badge/Resizable%20BAR-16GB%20VRAM%20Unlocked-success)
+
+Bộ công cụ tự động cho **AMD Radeon Instinct MI50** (đã flash vBIOS **Radeon Pro VII** / **Radeon VII**) giúp kích hoạt đầy đủ **AMD Software: Adrenalin Edition** (Menu Gaming, Record & Stream, Overlay, WattMan / OverDrive 8), mở khóa **4 mốc TDP (190W / 250W / 300W / 350W)**, **Resizable BAR / Smart Access Memory (SAM)** và đổi tên hiển thị thành **AMD Radeon VII**.
 
 ---
 
 ## Tính năng chính
 
-- **Tự động nhận diện GPU trong Registry** (`0000`, `0001`, `0002`, ...): Hoạt động chính xác ngay cả trên máy có bật card đồ họa tích hợp (iGPU).
+- **Tự động nhận diện GPU trong Registry** (`0000`, `0001`, `0002`, ...): Hoạt động chính xác ngay cả trên hệ thống có bật iGPU.
+- **Giao diện tích chọn linh hoạt (`[X]` = Bật / `[ ]` = Tắt):** Cho phép bật/tắt độc lập từng tính năng trước khi áp dụng, hỗ trợ phím tắt `A` (Chọn/Bỏ tất cả), `S` (Bắt đầu) và `B` (Quay lại).
 - **Mở khóa đầy đủ giao diện Adrenalin Edition:**
-  - Hiện lại tab **Gaming**, **Record & Stream**, **Radeon Overlay** và các tùy chọn đồ họa game (Anti-Lag, Radeon Boost, Image Sharpening, Enhanced Sync...).
-  - Đổi tên hiển thị GPU thành **AMD Radeon VII**.
-- **Mở khóa tab Performance > Tuning (WattMan / OverDrive 8):**
-  - Bổ sung **SoftPowerPlayTable (SPPT)** từ bảng thông số Radeon VII để kích hoạt đầy đủ các thanh trượt: *Auto Overclock / Undervolt*, *Manual GPU Clock*, *Voltage*, *VRAM HBM2 Clock*, *Fan Curve* và *Power Limit*.
-- **Tùy chọn linh hoạt 4 mốc TDP:** `190W`, `250W`, `300W`, `350W` (kèm file `.mpt` và `MorePowerTool.zip` để tinh chỉnh sâu).
-- **Tự động mở khóa MSI Afterburner** *(nếu máy đã cài)*: Tắt `EnableULPS` trong Registry, tự động bật `UnlockVoltageControl`, `UnlockVoltageMonitoring`, `UnofficialOverclockingMode` và `ODNX2UnofficialOverclocking` trong `MSIAfterburner.cfg` để mở khóa các thanh trượt chỉnh Core, VRAM, Voltage, Power Limit và Fan.
-- **Hỗ trợ khôi phục 1 chạm (`[0]`):** Gỡ bỏ toàn bộ mod TDP và cờ Registry để quay về trạng thái gốc của driver & vBIOS.
+  - Hiện lại tab **Gaming**, **Record & Stream**, **Radeon Overlay** và các tính năng đồ họa (Anti-Lag, Radeon Boost, Image Sharpening, Enhanced Sync...).
+- **Đồng bộ tên `AMD Radeon VII`:** Đổi tên card trong cả AMD Software lẫn Windows Device Manager.
+- **Kích hoạt Resizable BAR / Smart Access Memory (SAM):**
+  - Bổ sung 3 khóa Registry (`KMD_RebarControlMode`, `KMD_RebarControlSupport`, `KMD_EnableRebarForLegacyASIC`) giúp mở khóa **BAR0 = 16384 MB (16 GB VRAM)** trên kiến trúc Vega 20 (đã kiểm chứng nhận `Resizable BAR: Enabled` trên GPU-Z).
+- **Mở khóa Performance > Tuning (WattMan / OverDrive 8) & 4 mốc TDP:**
+  - Nạp **SoftPowerPlayTable (SPPT)** với 4 mức công suất: **`190W`**, **`250W`** *(Khuyên dùng)*, **`300W`**, **`350W`** để mở khóa thanh trượt *Auto Overclock / Undervolt*, *Manual GPU Clock*, *Voltage*, *VRAM HBM2 Clock*, *Fan Curve* và *Power Limit*.
+  - Kèm sẵn file `.mpt` và `MorePowerTool.zip` để tinh chỉnh sâu nếu cần.
+- **Khôi phục 1 chạm (`[0]`):** Gỡ bỏ toàn bộ mod TDP, Adrenalin, Resizable BAR và tên card để quay về trạng thái nguyên bản của driver & vBIOS.
 
 ---
 
@@ -22,7 +28,7 @@ Bộ công cụ tự động kích hoạt đầy đủ tính năng **AMD Softwar
 
 | File | Mô tả |
 | :--- | :--- |
-| `Kich_Hoat_Radeon_VII.bat` | Script chạy chính (tiếng Việt, tự động xin quyền Administrator). |
+| `Kich_Hoat_Radeon_VII.bat` | Script chạy chính (tự động xin quyền Administrator, nhận diện GPU & menu tích chọn). |
 | `adrenalin_unlock.reg` | Khóa Registry chuyển driver sang Adrenalin Edition, mở Gaming/WattMan và đổi tên `AMD Radeon VII`. |
 | `sppt_190W.reg` | SoftPowerPlayTable mở khóa OverDrive 8 với mức công suất **190W**. |
 | `sppt_250W.reg` | SoftPowerPlayTable mở khóa OverDrive 8 với mức công suất **250W** (Chuẩn Radeon VII). |
@@ -36,31 +42,44 @@ Bộ công cụ tự động kích hoạt đầy đủ tính năng **AMD Softwar
 
 ## Yêu cầu trước khi sử dụng
 
-1. Card **MI50** đã được flash vBIOS **Radeon Pro VII** (hoặc Radeon VII).
-2. Windows 10 / Windows 11 đã cài sẵn driver AMD (khuyên dùng **R.ID / Amernime Zone 24.9.1 / 25.3.1** hoặc **AMD Software: PRO Edition** / **Adrenalin 24.9.1**).
+1. Card **MI50** đã được flash vBIOS **Radeon Pro VII** (hoặc dùng trực tiếp cho Radeon Pro VII / Radeon VII).
+2. Windows 10 / Windows 11 (64-bit, chuẩn **UEFI / GPT**) đã cài sẵn driver AMD (khuyên dùng **R.ID / Amernime Zone 24.9.1 / 25.3.1** hoặc **AMD Software: PRO Edition** / **Adrenalin 24.9.1**).
+3. **Để dùng Resizable BAR (SAM):** Trong BIOS/UEFI của mainboard cần bật:
+   - `Above 4G Decoding`: **Enabled**
+   - `Resizable BAR Support`: **Enabled** (hoặc *Auto*)
+   - `CSM (Compatibility Support Module)`: **Disabled**
 
 ---
 
 ## Hướng dẫn sử dụng
 
-1. Tải về và giải nén thư mục `Radeon_VII_Full_Unlock`.
-2. Nhấp đúp vào file **`Kich_Hoat_Radeon_VII.bat`** (bấm **Yes** nếu Windows hiện hộp thoại xin quyền Administrator).
-3. Chọn mốc TDP phù hợp với hệ thống tản nhiệt và nguồn của bạn:
+1. Tải về (hoặc `git clone`) và giải nén thư mục dự án.
+2. Nhấp đúp vào **`Kich_Hoat_Radeon_VII.bat`** (bấm **Yes** khi Windows hỏi quyền Administrator).
+3. **Bước 1 — Chọn mốc TDP** (hoặc chọn `[5]` để giữ nguyên TDP):
    - **`[1]` 190W:** An toàn, mát mẻ — phù hợp cho tản lồng sóc (blower) server hoặc tản nhỏ.
    - **`[2]` 250W:** Chuẩn Radeon VII *(Khuyên dùng)* — cân bằng tốt giữa hiệu năng và nhiệt độ cho card đã độ tản 2–3 quạt.
    - **`[3]` 300W:** Ép xung cao — yêu cầu tản nhiệt rất tốt và bộ nguồn công suất lớn.
    - **`[4]` 350W:** Mức tối đa — chỉ dành cho tản nhiệt nước custom và nguồn khỏe.
-   - **`[5]` Giữ nguyên TDP:** Chỉ mở khóa Menu Gaming, Adrenalin Edition và đổi tên card, không thay đổi bảng TDP hiện tại.
-4. Sau khi script báo **`HOAN TAT!`**, nhập **`Y`** rồi nhấn **Enter** để khởi động lại máy (**Restart PC**).
-5. Mở **AMD Software** sau khi vào lại Windows để sử dụng đầy đủ tab **Gaming** và **Performance > Tuning (WattMan)**.
+   - **`[5]` Tùy chỉnh tính năng:** Không thay đổi bảng TDP mặc định.
+4. **Bước 2 — Tích chọn tính năng cần kích hoạt:**
+   - Nhập số **`1`–`4`** để bật/tắt (`[X]` = Bật, `[ ]` = Tắt) từng mục:
+     - `[1]` Mở khóa Menu Gaming, WattMan, Adrenalin Edition
+     - `[2]` Đồng bộ tên `"AMD Radeon VII"` trong Device Manager
+     - `[3]` Kích hoạt Resizable BAR (Smart Access Memory - SAM)
+     - `[4]` Nạp bảng PowerPlay mở khóa TDP
+   - Nhấn **`A`** để chọn tất cả / bỏ chọn tất cả.
+   - Nhấn **`S`** để **Bắt đầu thực hiện**, hoặc **`B`** để **Quay trở lại** Menu chính.
+5. Sau khi script báo **`HOAN TAT!`**, nhập **`Y`** rồi nhấn **Enter** để khởi động lại máy (**Restart PC**).
+6. Sau khi vào lại Windows:
+   - Mở **AMD Software** để kiểm tra tab **Gaming** và **Performance > Tuning (WattMan)**.
+   - Mở **GPU-Z > Advanced > PCIe Resizable BAR** để xác nhận `Resizable BAR: Enabled` và `BAR0: 16384 MB`.
 
 ---
 
 ## Khôi phục về mặc định ban đầu
 
-Nếu muốn quay về trạng thái nguyên bản của driver và vBIOS:
-1. Mở lại **`Kich_Hoat_Radeon_VII.bat`**.
-2. Chọn phím **`[0]`** rồi nhấn **Enter**.
+1. Chạy lại **`Kich_Hoat_Radeon_VII.bat`**.
+2. Chọn **`[0]`** rồi nhấn **Enter** để xóa toàn bộ SoftPowerPlayTable, cờ Adrenalin, Resizable BAR và tên tùy chỉnh.
 3. Khởi động lại máy để hoàn tất.
 
 ---
@@ -70,3 +89,20 @@ Nếu muốn quay về trạng thái nguyên bản của driver và vBIOS:
 - Luôn theo dõi nhiệt độ **GPU Hotspot (Junction)** và **HBM2** khi chơi game hoặc benchmark (như 3DMark Time Spy Stress Test).
 - Nên kết hợp **Undervolt** (giảm điện áp GPU trong WattMan) để card chạy mát hơn và giữ xung boost ổn định hơn.
 - Nếu gặp hiện tượng nháy/đen màn hình khi lướt web hoặc xem video ở chế độ nhàn rỗi trên Windows 10/11, hãy thử tắt **MPO (Multiplane Overlay)** và tắt *Hardware Acceleration* trong trình duyệt/Discord.
+
+---
+
+## English Overview
+
+One-click Windows batch toolkit for **AMD Radeon Instinct MI50** (flashed with **Radeon Pro VII** / **Radeon VII** vBIOS) to unlock:
+- **AMD Software: Adrenalin Edition** UI (Gaming tab, Record & Stream, Overlay, Anti-Lag, Radeon Boost, Image Sharpening)
+- **Performance > Tuning (WattMan / OverDrive 8)** with selectable **SoftPowerPlayTable (SPPT)** TDP presets (**190W / 250W / 300W / 350W**)
+- **Resizable BAR / Smart Access Memory (SAM)** (`BAR0: 16384 MB` on Vega 20 via `KMD_RebarControlMode`, `KMD_RebarControlSupport`, `KMD_EnableRebarForLegacyASIC`)
+- **Device Manager & Driver Rename** to `AMD Radeon VII`
+- **Interactive `[X]`/`[ ]` Checklist** (`S` to Start, `B` to Back, `A` to Toggle All) and **1-Click Reset (`[0]`)**
+
+*(Note: For Resizable BAR, enable **Above 4G Decoding** & **Resizable BAR** and disable **CSM** in your motherboard BIOS/UEFI).*
+
+---
+
+Nếu thấy dự án hữu ích, hãy tặng mình **1 Star ⭐** trên GitHub để nhiều anh em dùng MI50 / Radeon Pro VII biết đến hơn nhé!
