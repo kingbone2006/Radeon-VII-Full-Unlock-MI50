@@ -80,9 +80,19 @@ Bộ công cụ tự động cho **AMD Radeon Instinct MI50** (đã flash vBIOS 
 
 ## Kết quả thực tế (Verified Result)
 
-Sau khi chạy script kích hoạt và khởi động lại máy, **GPU-Z** xác nhận `AMD Radeon VII`, `Resizable BAR: Enabled` và **`BAR0: 16384 MB`** (mở đủ 16 GB HBM2 VRAM):
+Sau khi chạy script kích hoạt và khởi động lại máy:
 
-![GPU-Z Resizable BAR Enabled 16384 MB](assets/gpuz-rebar.png)
+- **Tab Gaming (AMD Software: Adrenalin Edition):** Mở khóa đầy đủ *Radeon Anti-Lag, Radeon Chill, Image Sharpening, Enhanced Sync, FreeSync* và hiển thị `AMD Radeon VII`:
+  ![AMD Software Gaming Tab](assets/adrenalin-gaming.png)
+
+- **Tab Performance > Tuning:** Nhận diện `AMD Radeon VII (Primary/Discrete)` và bật **Resizable BAR (SAM)**:
+  ![AMD Software Resizable BAR Enabled](assets/adrenalin-rebar.png)
+
+- **GPU-Z:** Xác nhận `Resizable BAR: Enabled` và **`BAR0: 16384 MB`** (mở đủ 16 GB HBM2 VRAM):
+  ![GPU-Z Resizable BAR Enabled 16384 MB](assets/gpuz-rebar.png)
+
+- **FurMark Stress Test:** Nhận diện `AMD Radeon VII` và công suất đẩy lên **~248W** (mốc `250W` SPPT):
+  ![FurMark 250W TDP Unlocked](assets/furmark-250w.png)
 
 ---
 
