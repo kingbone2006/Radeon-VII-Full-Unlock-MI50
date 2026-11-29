@@ -26,22 +26,6 @@ Bộ công cụ tự động cho **AMD Radeon Instinct MI50** (đã flash vBIOS 
 
 ---
 
-## Danh sách file trong bộ công cụ
-
-| File | Mô tả |
-| :--- | :--- |
-| `Kich_Hoat_Radeon_VII.bat` | Script chạy chính (tự động xin quyền Administrator, nhận diện GPU & menu tích chọn). |
-| `adrenalin_unlock.reg` | Khóa Registry chuyển driver sang Adrenalin Edition, mở Gaming/WattMan và đổi tên `AMD Radeon VII`. |
-| `sppt_190W.reg` | SoftPowerPlayTable mở khóa OverDrive 8 với mức công suất **190W**. |
-| `sppt_250W.reg` | SoftPowerPlayTable mở khóa OverDrive 8 với mức công suất **250W** (Chuẩn Radeon VII). |
-| `sppt_300W.reg` | SoftPowerPlayTable mở khóa OverDrive 8 với mức công suất **300W**. |
-| `sppt_350W.reg` | SoftPowerPlayTable mở khóa OverDrive 8 với mức công suất **350W**. |
-| `sppt_*.mpt` | Các file profile gốc tương ứng để mở/tùy chỉnh thêm trong MorePowerTool. |
-| `MorePowerTool.zip` | Công cụ MorePowerTool (Igor's LAB) để chỉnh sửa sâu thông số PowerPlay nếu cần. |
-| `Huong_Dan_Su_Dung.txt` | Hướng dẫn nhanh offline. |
-
----
-
 ## Yêu cầu trước khi sử dụng
 
 1. Card **MI50** đã được flash vBIOS **Radeon Pro VII** (hoặc dùng trực tiếp cho Radeon Pro VII / Radeon VII).
